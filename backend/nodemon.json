@@ -1,0 +1,1 @@
+{\n  "watch": ["src"],\n  "ext": "js",\n  "ignore": ["node_modules"],\n  "exec": "node src/server.js"\n}
